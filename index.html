@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daredevil Fan Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+   
+<header id="main-header">
+    <nav id="navbar">
+        <div class="contenedor">
+            <h1><img src="imagenes/logo.png" class="logo" alt="Logo"></h1>
+            <ul>
+                <li><a href="#showcase"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li><a href="#characters"><i class="fa-solid fa-user"></i>Characters</a></li>
+                <li><a href="#video"><i class="fa-solid fa-play"></i>Trailer</a></li>
+                <li><a href="#contact"><i class="fa fa-envelope" aria-hidden="true"></i>Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section id="showcase">
+    <div class="contenedor">
+        <img src="imagenes/showcase.png" alt="Show title" class="showcase-title">
+        <a href="#video" class="btn btn-red">See trailer now</a>
+    </div>
+</section>
+
+<section id="characters">
+    <div class="contenedor">
+        <h2 class="section-title"> Main Characters</h2>
+        <div class="characters-row">
+            <div class="character-box">
+                <img src="imagenes/daredevil.png" class="dd" alt="Daredevil">
+                <h4>Daredevil</h4>
+                <p>The protector of Hell's Kitchen.</p>
+            </div>
+            <div class="character-box">
+                <img src="imagenes/bullseye.jpg" class="by" alt="Bullseye">
+                <h4>Bullseye</h4>
+                <p>The deadly assassin who never misses.</p>
+            </div>
+            <div class="character-box">
+                <img src="imagenes/kingpin.jpg" alt="Kingpin">
+                <h4>Kingpin</h4>
+                <p>The powerful crime lord of New York.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr>
+
+<section id="video">
+    <div class="contenedor">
+        <h4 class="section-title">watch trailer now</h4>
+        <div class="video-box">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/U1MqJBVn8Rk?si=a2v48eScNCY2AHgM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+</section>
+
+<hr>
+
+<section id="contact">
+    <div class="contenedor">
+        <h4 class="section-title">Contact us - be part of resistance</h4>
+        <form action="" method="post" enctype="multipart/form-data" class="contact-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Escribe aqui tu nombre" minlength="3" maxlength="50" required class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="mail">Mail</label>
+                <input type="email" id="mail" name="mail" placeholder="Escribe aqui tu correo" required class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Escribe aqui tu contraseña" minlength="5" required class="form-control">
+            </div>
+            <div class="form-group">
+                <label for="adress">Address</label>
+                <input type="text" id="adress" name="adress" placeholder="Escribe aqui tu dirección" minlength="5" required class="form-control">
+            </div>
+            <input type="submit" value="Enviar" class="btn btn-red">
+        </form>
+    </div>
+</section>
+</main>
+
+<footer id="main-footer">
+    <div class="contenedor">
+        <p>@2026 daredevil fan page</p>
+        <p>leandro lima</p>
+        <p>talento tech</p>
+    </div>
+</footer>
+    
+</body>
+</html>

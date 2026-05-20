@@ -1,0 +1,244 @@
+/*Reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Utility classes */
+.contenedor {
+    margin: auto;
+    max-width: 1300px;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+hr{
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, red, transparent);
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.btn-red {
+    background-color: rgb(226, 10, 10);
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+}
+
+/*navbar*/
+#navbar {
+    padding: 20px 0;
+    position: absolute;
+    width: 100%;
+}
+
+#navbar .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#navbar ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 10px;
+}
+
+#navbar ul li a{
+    display: inline-block;
+    padding: 15px;
+    color: rgb(221, 158, 158);
+}
+
+#navbar i {
+    padding-right: 5px;
+    color: rgb(197, 0, 0);
+}
+
+#navbar ul li a:hover {
+    background-color: rgb(228, 119, 119);
+    color: white;
+    border-radius: 40px;
+}
+
+#navbar .logo{
+    max-width: 35px;
+}
+
+
+/* Showcase */
+#showcase {
+    background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.85)), url(https://images.hdqwalls.com/wallpapers/marvel-daredevil-born-again-season-2-do.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#showcase .contenedor {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+#showcase .showcase-title{
+    width: 100%;
+    max-width: 400px;
+    filter: drop-shadow(0 0 20px rgba(255,0,0,0.35));
+}
+
+/* Characters */
+
+#characters {
+    background: black;
+    padding: 120px 0;
+}
+
+.section-title {
+    color: rgb(180, 29, 29);
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.characters-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.character-box {
+    width: 300px;
+    background: #111;
+    border-radius: 6px;
+    border: 3px solid rgb(122, 0, 0);
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.dd {
+    object-position: center;
+}
+
+.by {
+    object-position: top;
+}
+
+.character-box img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.character-box h4 {
+    color: red;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.character-box p {
+    color: #ccc;
+    padding: 10px 15px 20px;
+    font-size: 14px;
+}
+
+.character-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255,0,0,0.4);
+}
+
+/* Video */
+
+#video{
+    background-color: black;
+    padding: 100px 80px;
+}
+
+.video-box{
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.video-box iframe{
+    max-width: 768px;
+    margin: auto;
+}
+
+/* Contact */
+#contact{
+    background-color: black;
+    padding: 100px 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-form{
+    max-width: 500px;
+    background-color: #111;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+    margin: auto;
+}
+
+#contact label{
+    color: rgb(190,0,0);
+    font-weight: bold;
+}
+
+#contact .form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+#contact .form-control{
+    background-color: black;
+    color: red;
+    border: 1px solid rgb(139,0,0);
+    padding: 12px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+form .btn{
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Footer */
+#main-footer{
+    padding: 60px;
+    text-align: center;
+    background-color: rgb(205, 7, 7);
+}
+
+#main-footer p{
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+
