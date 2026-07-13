@@ -16,6 +16,7 @@
             <ul>
                 <li><a href="#showcase"><i class="fa-solid fa-house"></i>Home</a></li>
                 <li><a href="#characters"><i class="fa-solid fa-user"></i>Characters</a></li>
+                <li><a href="#productos"><i class="fa fa-shopping-cart" aria-hidden="true"></i>Products</a></li>
                 <li><a href="#video"><i class="fa-solid fa-play"></i>Trailer</a></li>
                 <li><a href="#contact"><i class="fa fa-envelope" aria-hidden="true"></i>Contact</a></li>
             </ul>
@@ -53,6 +54,47 @@
         </div>
     </div>
 </section>
+
+<hr>
+
+<section class="productos-section" id="productos">
+    <div class="contenedor">
+        <h2 class="section-title">Hell's Kitchen Shop</h2>
+
+        <div class="tienda-container">
+
+        <!-- Lista de productos disponibles -->
+        <div class="productos-lista">
+            <h3>Productos disponibles</h3>
+            <ul id="lista-productos">
+                <!-- Los productos se cargan desde JavaScript -->
+            </ul>
+        </div>
+
+        <!-- Carrito -->
+        <aside class="carrito-box">
+            <h3>🛒 Tu carrito (<span id="cantidad-carrito">0</span>)</h3>
+
+            <ul id="items-carrito">
+                <!-- Los items del carrito se cargan desde JavaScript -->
+            </ul>
+
+            <div class="carrito-total">
+                <span>Total:</span>
+                <strong id="total-carrito">$0</strong>
+            </div>
+
+            <div class="carrito-acciones">
+                <button id="btn-vaciar" class="btn-secundario">Vaciar</button>
+                <button id="btn-pagar" class="btn">Pagar</button>
+            </div>
+
+            <p class="carrito-nota">* El pago es una demostración, no se procesa ningún cobro real.</p>
+        </aside>
+
+    </div>
+</section>
+
 
 <hr>
 
@@ -101,5 +143,8 @@
     </div>
 </footer>
     
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="js/script.js"></script>
+
 </body>
 </html>

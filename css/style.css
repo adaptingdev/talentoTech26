@@ -1,11 +1,13 @@
 /*Reset*/
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Utility classes */
+/*Utility classes*/
+
 .contenedor {
     margin: auto;
     max-width: 1300px;
@@ -16,11 +18,12 @@ a {
     text-decoration: none;
 }
 
-hr{
+hr {
     border: none;
     height: 1px;
     background: linear-gradient(to right, transparent, red, transparent);
 }
+
 
 .btn {
     display: inline-block;
@@ -38,7 +41,9 @@ hr{
     font-weight: bold;
 }
 
-/*navbar*/
+
+/*Navbar*/
+
 #navbar {
     padding: 20px 0;
     position: absolute;
@@ -58,7 +63,7 @@ hr{
     gap: 10px;
 }
 
-#navbar ul li a{
+#navbar ul li a {
     display: inline-block;
     padding: 15px;
     color: rgb(221, 158, 158);
@@ -75,14 +80,20 @@ hr{
     border-radius: 40px;
 }
 
-#navbar .logo{
+#navbar .logo {
     max-width: 35px;
 }
 
 
-/* Showcase */
+/*Showcase*/
+
 #showcase {
-    background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.85)), url(https://images.hdqwalls.com/wallpapers/marvel-daredevil-born-again-season-2-do.jpg);
+    background-image: linear-gradient(
+        rgba(0,0,0,0.1),
+        rgba(0,0,0,0.85)
+    ),
+    url(https://images.hdqwalls.com/wallpapers/marvel-daredevil-born-again-season-2-do.jpg);
+
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -97,11 +108,12 @@ hr{
     gap: 10px;
 }
 
-#showcase .showcase-title{
+#showcase .showcase-title {
     width: 100%;
     max-width: 400px;
     filter: drop-shadow(0 0 20px rgba(255,0,0,0.35));
 }
+
 
 /* Characters */
 
@@ -111,7 +123,7 @@ hr{
 }
 
 .section-title {
-    color: rgb(180, 29, 29);
+    color: rgb(180,29,29);
     text-align: center;
     font-size: 40px;
     margin-bottom: 50px;
@@ -130,10 +142,16 @@ hr{
     width: 300px;
     background: #111;
     border-radius: 6px;
-    border: 3px solid rgb(122, 0, 0);
+    border: 3px solid rgb(122,0,0);
     overflow: hidden;
     text-align: center;
     transition: 0.3s;
+}
+
+.character-box img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
 }
 
 .dd {
@@ -142,12 +160,6 @@ hr{
 
 .by {
     object-position: top;
-}
-
-.character-box img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
 }
 
 .character-box h4 {
@@ -167,53 +179,236 @@ hr{
     box-shadow: 0 10px 25px rgba(255,0,0,0.4);
 }
 
-/* Video */
+/* Shop*/
+.productos-section {
+    padding: 80px 20px;
+    background-color: #050505;
+}
 
-#video{
+.tienda-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.productos-lista h3,
+.carrito-box h3 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* Productos */
+#lista-productos {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.producto-card {
+    width: 220px;
+    background: #111;
+    border-radius: 6px;
+    border: 3px solid rgb(122,0,0);
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+    color: white;
+}
+
+.producto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.producto-card h3 {
+    color: red;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.producto-card p {
+    color: #ccc;
+    padding: 10px 15px;
+    font-size: 16px;
+}
+
+.producto-card .btn {
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    font-size: 13px;
+}
+
+.producto-card:hover {
+    box-shadow: 0 10px 25px rgba(255,0,0,0.4);
+}
+
+.btn-agregar {
+    padding: 8px 16px;
+    background: linear-gradient(135deg,#ffcc00,#ff9900);
+    color:#111;
+    font-weight:bold;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.btn-agregar:hover {
+    transform: translateY(-2px);
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Carrito */
+.carrito-box {
+    background: rgb(205,7,7);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#items-carrito {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.carrito-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    color: white;
+}
+
+.carrito-item span:first-child {
+    flex: 1;
+}
+
+.carrito-precio {
+    color: white;
+}
+
+.carrito-vacio {
+    color: white;
+    font-style: italic;
+    padding: 10px 0;
+}
+
+.btn-quitar {
+    background: #e74c3c;
+    color: black;
+    border: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 13px;
+    line-height: 1;
+}
+
+.btn-quitar:hover {
+    background: #c0392b;
+}
+
+.carrito-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    padding: 15px 0;
+    border-top: 2px solid rgba(255,255,255,0.4);
+    color: black;
+}
+
+.carrito-acciones {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.carrito-acciones .btn,
+.carrito-acciones .btn-secundario {
+    flex: 1;
+    text-align: center;
+    cursor: pointer;
+    font-size: 0.95rem;
+    padding: 10px;
+}
+
+.btn-secundario {
+    background: #ddd;
+    color: #333;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-secundario:hover {
+
+    background: #ccc;
+}
+
+.carrito-nota {
+    margin-top: 15px;
+    font-size: 12px;
+    color: black;
+}
+
+/* Video */
+#video {
     background-color: black;
     padding: 100px 80px;
 }
 
-.video-box{
+.video-box {
     display: flex;
     justify-content: center;
     padding: 80px 0;
 }
 
-.video-box iframe{
+.video-box iframe {
     max-width: 768px;
     margin: auto;
 }
 
-/* Contact */
-#contact{
+/* Contacto */
+#contact {
     background-color: black;
     padding: 100px 80px;
     display: flex;
     justify-content: center;
 }
 
-.contact-form{
+.contact-form {
     max-width: 500px;
     background-color: #111;
     padding: 40px;
     border-radius: 10px;
-    box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+    box-shadow: 0 0 25px rgba(255,0,0,0.5);
     margin: auto;
 }
 
-#contact label{
+#contact label {
     color: rgb(190,0,0);
     font-weight: bold;
 }
 
-#contact .form-group{
+#contact .form-group {
     display: flex;
     flex-direction: column;
     margin-bottom: 20px;
 }
 
-#contact .form-control{
+#contact .form-control {
     background-color: black;
     color: red;
     border: 1px solid rgb(139,0,0);
@@ -222,7 +417,7 @@ hr{
     margin-top: 5px;
 }
 
-form .btn{
+form .btn {
     width: 100%;
     border: none;
     cursor: pointer;
@@ -230,15 +425,13 @@ form .btn{
 }
 
 /* Footer */
-#main-footer{
+#main-footer {
     padding: 60px;
     text-align: center;
-    background-color: rgb(205, 7, 7);
+    background-color: rgb(205,7,7);
 }
 
-#main-footer p{
+#main-footer p {
     text-transform: capitalize;
     margin-bottom: 10px;
 }
-
-
